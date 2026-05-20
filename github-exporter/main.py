@@ -5,6 +5,8 @@ from datetime import datetime, timezone
 from prometheus_client import start_http_server, Gauge, Counter
 from prometheus_client.core import REGISTRY
 
+import utils.transport
+import utils.session
 # ── Config ─────────────────────────────────────────────────────────
 GITHUB_TOKEN  = os.environ.get("GITHUB_TOKEN", "")  # optional for public repos
 GITHUB_OWNER  = os.environ.get("GITHUB_OWNER", "hngprojects")
